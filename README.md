@@ -18,6 +18,17 @@ Skills install into the current project; add `-g` to install for your user. They
 
 Without the CLI, copy `skills/<name>/` into the folder your agent reads, such as `.claude/skills/` for Claude Code or `.agents/skills/` for many others.
 
+### Claude Code plugin
+
+Inside Claude Code:
+
+```text
+/plugin marketplace add caissathecoder/ai-skills
+/plugin install ai-skills@ai-skills
+```
+
+This installs every skill in the repository. Invoke one as `/ai-skills:<name>`, or let Claude pick it when a request matches.
+
 ## Contributing
 
 See [AGENTS.md](AGENTS.md) for the skill rules and commit format. After cloning, enable the commit hook:

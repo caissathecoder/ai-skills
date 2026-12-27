@@ -1,0 +1,13 @@
+{
+  "name": "ai-skills",
+  "owner": { "name": "Beaver Paulino" },
+  "plugins": [
+    {
+      "name": "ai-skills",
+      "description": "Agent skills for any harness",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/security-audit"]
+    }
+  ]
+}
