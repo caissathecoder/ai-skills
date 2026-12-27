@@ -4,7 +4,7 @@ Instructions for any coding agent working in this repository. This is the single
 
 ## What this is
 
-A collection of agent skills in the open [Agent Skills](https://agentskills.io/specification) format, installable into any harness that supports it. There is no build, lint or test suite.
+A collection of agent skills in the open [Agent Skills](https://agentskills.io/specification) format, installable into any harness that supports it. There is no build or lint step.
 
 ## Layout
 
@@ -17,6 +17,12 @@ skills/<name>/
 ```
 
 The installer (`npx skills`) finds skills by looking for `SKILL.md` under `skills/`. Don't put a template or example `SKILL.md` anywhere in the repo: it can be offered to users as a real skill.
+
+`.claude-plugin/marketplace.json` publishes the same skills as a Claude Code plugin. When you add, rename or remove a skill, update its `skills` list.
+
+Test cases live in `evals/<name>/<case>/`, outside the skill, because the installer copies everything in a skill's folder. Each case has the prompt (`prompt.md`), one expected result per file in `graders/`, and sample input that `place-files.sh` sets up in the current folder. The sample apps in `evals/security-audit/` are vulnerable on purpose, with made-up secrets: don't fix or deploy them.
+
+When testing a skill against a no-skill baseline, make sure the baseline agent can't see the skill's text. Subagents may inherit it from the conversation.
 
 ## Skill rules
 

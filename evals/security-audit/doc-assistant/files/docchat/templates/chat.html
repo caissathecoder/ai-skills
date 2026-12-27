@@ -1,0 +1,5 @@
+<!doctype html>
+<title>DocChat</title>
+<p>Signed in as {{ current_user.email }}</p>
+<form method="post"><input name="question" required><button>Ask</button></form>
+{% if answer %}<article>{{ answer|safe }}</article>{% endif %}

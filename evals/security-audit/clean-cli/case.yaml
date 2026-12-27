@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: clean-cli
+expected_outcome: |
+  Reports a small local tool honestly: mostly PASS or N/A, with no invented serious findings.
+context:
+  scaffold_script: place-files.sh

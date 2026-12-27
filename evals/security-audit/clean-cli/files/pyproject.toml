@@ -1,0 +1,13 @@
+[project]
+name = "csvtidy"
+version = "0.3.0"
+description = "Clean up CSV files from the command line"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+csvtidy = "csvtidy.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
