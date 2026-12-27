@@ -4,13 +4,13 @@ Agent skills in the open [Agent Skills](https://agentskills.io) format, usable f
 
 ## Install
 
-Uses the [`skills`](https://github.com/vercel-labs/skills) CLI, which needs Node.js 22.20 or later. Replace `<owner>` with the GitHub account that hosts this repository.
+Uses the [`skills`](https://github.com/vercel-labs/skills) CLI, which needs Node.js 22.20 or later.
 
 ```sh
-npx skills add <owner>/ai-skills                    # choose skills and agents interactively
-npx skills add <owner>/ai-skills --list             # list skills without installing
-npx skills add <owner>/ai-skills --skill <name>     # one skill
-npx skills add <owner>/ai-skills -a codex -a cursor # specific agents
+npx skills add caissathecoder/ai-skills                    # choose skills and agents interactively
+npx skills add caissathecoder/ai-skills --list             # list skills without installing
+npx skills add caissathecoder/ai-skills --skill <name>     # one skill
+npx skills add caissathecoder/ai-skills -a codex -a cursor # specific agents
 npx skills add ./ai-skills                          # from a local clone
 ```
 
@@ -25,3 +25,7 @@ See [AGENTS.md](AGENTS.md) for the skill rules and commit format. After cloning,
 ```sh
 git config core.hooksPath .githooks
 ```
+
+## License
+
+[MIT](LICENSE)

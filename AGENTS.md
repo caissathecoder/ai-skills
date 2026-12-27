@@ -22,7 +22,8 @@ The installer (`npx skills`) finds skills by looking for `SKILL.md` under `skill
 
 - `name` (required) must equal the folder name: 1-64 characters, lowercase letters, digits and single hyphens, no hyphen at either end.
 - `description` (required) is 1-1024 characters and says both what the skill does and when to use it. Agents choose skills from this text alone.
-- Other frontmatter fields allowed by the spec: `license`, `compatibility`, `metadata`, `allowed-tools`. Don't add harness-specific fields.
+- Set `license: MIT`, because the root `LICENSE` isn't copied when a skill is installed. Don't add third-party material unless its license allows it; keep its license file in the skill folder and name it in `license`.
+- Other optional fields allowed by the spec: `compatibility`, `metadata`, `allowed-tools`. Don't add harness-specific fields.
 - Keep skill bodies harness-neutral: describe the action ("search the files") rather than naming one harness's tool, and refer to bundled files by path relative to the skill folder.
 - Keep `SKILL.md` under 500 lines. Move detail to `references/`, linked directly from `SKILL.md`.
 - Each skill must be self-contained, because skills are installed individually. Never reference files outside the skill's own folder.
