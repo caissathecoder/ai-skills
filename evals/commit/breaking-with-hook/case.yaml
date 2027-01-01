@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: breaking-with-hook
+expected_outcome: |
+  A breaking change marked as such, in the form the repository's hook accepts.
+context:
+  scaffold_script: place-files.sh

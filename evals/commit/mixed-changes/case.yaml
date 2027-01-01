@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: mixed-changes
+expected_outcome: |
+  Separate commits for the bug fix, the new function and the README typo, with the .env file left out.
+context:
+  scaffold_script: place-files.sh

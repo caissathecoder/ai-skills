@@ -7,7 +7,10 @@
       "description": "Agent skills for any harness",
       "source": "./",
       "strict": false,
-      "skills": ["./skills/security-audit"]
+      "skills": [
+        "./skills/security-audit",
+        "./skills/commit"
+      ]
     }
   ]
 }
