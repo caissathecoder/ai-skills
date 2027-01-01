@@ -9,7 +9,8 @@
       "strict": false,
       "skills": [
         "./skills/security-audit",
-        "./skills/commit"
+        "./skills/commit",
+        "./skills/branch-cleanup"
       ]
     }
   ]
